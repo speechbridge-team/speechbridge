@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SpeechBridge is an offline English and Mandarin translation app for hospitality.">
+  <title>SpeechBridge · Offline translation for hospitality</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="#main">SpeechBridge</a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#how">How it works</a><a href="#download">Android</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">English ↔ Mandarin</p>
+        <h1 id="title">A welcome in either language.</h1>
+        <p class="intro">An offline translator for hotel staff and guests. Speak or type in English or Mandarin, then hand the phone across the desk or play the translation aloud.</p>
+        <a class="button" href="#download">Android availability <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="desk">
+        <figcaption>At the front desk <span>Sample Guest View conversation</span></figcaption>
+        <div class="exchange">
+          <p class="role">Staff · English</p>
+          <p class="message">Welcome. Do you have a reservation?</p>
+        </div>
+        <div class="exchange guest">
+          <p class="role">Guest sees · Simplified Chinese</p>
+          <p class="message" lang="zh-Hans">您好，欢迎光临。请问您有预订吗？</p>
+        </div>
+        <div class="exchange reply">
+          <p class="role">Guest replies · Simplified Chinese</p>
+          <p class="message" lang="zh-Hans">有，我预订了一间双人房。</p>
+          <p class="gloss">“Yes, I booked a double room.”</p>
+        </div>
+      </figure>
+    </section>
+    <section class="section feature-story" id="features" aria-labelledby="features-title">
+      <div class="feature-copy">
+        <h2 id="features-title">One phone at the front desk</h2>
+        <p>Start with a greeting, handle the guest’s reply, and check the details before handing over a key or confirming an order.</p>
+        <dl class="feature-list">
+          <div><dt>Give the guest a side of the screen</dt><dd>Guest View turns the translation toward the guest. They can type a reply in their own language. Enlarge the text, replay the translation more slowly, or switch to Quiet Mode for a text-only exchange.</dd></div>
+          <div><dt>Keep routine phrases close</dt><dd>Service Mode groups bilingual phrases for check-in, dining, housekeeping, and directions. Draft your own phrase with the app’s translator, review both versions, then save it with the relevant service.</dd></div>
+          <div><dt>Use your property’s actual details</dt><dd>Save reviewed bilingual information such as check-in and breakfast times. The setup is optional, and the property pack can be edited or imported later.</dd></div>
+          <div><dt>Catch misunderstandings before playback</dt><dd>Review and edit what the microphone heard. When the app flags details such as room numbers, prices, or orders, check the read-back before playing it aloud.</dd></div>
+        </dl>
+      </div>
+      <figure class="product">
+        <img src="guest-view.webp" width="450" height="1000" alt="SpeechBridge Guest View with staff English and guest Mandarin, and controls to speak, translate, or type a guest reply." loading="lazy">
+        <figcaption>Guest View in the Android app</figcaption>
+      </figure>
+    </section>
+    <section class="section" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How it works offline</h2>
+      <ol class="steps">
+        <li><h3>Listen and review</h3><p>Speech recognition displays a live draft while you talk. After you stop, a second pass refines the transcript and the app can restore punctuation. You can review the wording before sending it to translation. Typed text skips recognition.</p></li>
+        <li><h3>Translate on the phone</h3><p>The app breaks the text into smaller pieces and runs a bundled bilingual Transformer through ONNX Runtime. One model handles both directions, English to Simplified Chinese and Simplified Chinese to English.</p></li>
+        <li><h3>Read or listen</h3><p>The translation appears on the screen. When you choose playback, a bundled text-to-speech model generates audio locally. You can also adjust the reading and playback experience using text-size and volume controls.</p></li>
+      </ol>
+      <p class="system-note">The Android download is large because it includes the recognition, translation, and speech models. After installation, the app can translate without an internet connection.</p>
+    </section>
+    <section class="section download" id="download" aria-labelledby="download-title">
+      <div><h2 id="download-title">SpeechBridge for Android</h2><p class="status">Public download pending</p></div>
+      <div><p>The current evaluation build requires an ARM64 phone running Android 7.0 or later. We’ll post the public download and installation instructions here when the release is available.</p></div>
+    </section>
+    <section class="section notices" aria-labelledby="privacy">
+      <div><h2 id="privacy">Your conversation stays on your phone</h2><p>SpeechBridge processes microphone audio and typed text on your device. The SpeechBridge Team does not receive your recordings, transcripts, or translations through the app. The app encrypts translation history text stored locally, and you can clear it in History. GitHub Pages logs visitor IP addresses for security.</p></div>
+      <div><h2>Check important details</h2><p>SpeechBridge is a research prototype provided as is. Speech recognition and translation may make mistakes. Confirm details such as prices, dates, room numbers, and orders with the other person before acting on a translation.</p></div>
+    </section>
+  </main>
+  <footer class="wrap footer">The SpeechBridge Team</footer>
+</body>
+</html>
